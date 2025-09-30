@@ -1,0 +1,40 @@
+  
+  .money {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-image: url('tienbay.png'); 
+    background-size: cover;
+    background-color: transparent;
+    animation: fall linear infinite;
+  }
+  .flower {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-size: cover;
+    animation: fall linear infinite;
+  }
+  
+  .flower.hoamai {
+    background-image: url('hoamai.png'); 
+  }
+  
+  .flower.hoadao {
+    background-image: url('hoadao.png'); 
+  }
+  
+  @keyframes fall {
+    0% {
+      transform: translateY(-50px) rotate(0deg);
+      opacity: 0;
+    }
+    50% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(100vh) rotate(360deg);
+      opacity: 0;
+    }
+  }
+  
